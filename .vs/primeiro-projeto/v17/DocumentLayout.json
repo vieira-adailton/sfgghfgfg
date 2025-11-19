@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|c:\\users\\lab1065\\desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\novoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\novoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B6658B7-533F-4A1B-A475-9397554DFC67}|primeiro-projeto\\primeiro-projeto.csproj|solutionrelative:primeiro-projeto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "novoForm.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoForm.cs",
+              "RelativeDocumentMoniker": "primeiro-projeto\\novoForm.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoForm.cs",
+              "RelativeToolTip": "primeiro-projeto\\novoForm.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T23:26:18.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.resx",
+              "RelativeDocumentMoniker": "primeiro-projeto\\Form1.resx",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.resx",
+              "RelativeToolTip": "primeiro-projeto\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T22:30:37.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "primeiro-projeto\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.Designer.cs",
+              "RelativeToolTip": "primeiro-projeto\\Form1.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:28:57.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.cs",
+              "RelativeDocumentMoniker": "primeiro-projeto\\Form1.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.cs",
+              "RelativeToolTip": "primeiro-projeto\\Form1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:26:39.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "novoForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoForm.cs",
+              "RelativeDocumentMoniker": "primeiro-projeto\\novoForm.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\novoForm.cs [Design]",
+              "RelativeToolTip": "primeiro-projeto\\novoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T23:20:43.665Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.cs",
+              "RelativeDocumentMoniker": "primeiro-projeto\\Form1.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\projeto\\primeiro-projeto\\primeiro-projeto\\Form1.cs [Design]",
+              "RelativeToolTip": "primeiro-projeto\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:22:27.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
